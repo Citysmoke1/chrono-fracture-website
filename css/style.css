@@ -1,4 +1,4 @@
-/* Chrono-Fracture — Trefoil site
+/* Chrono-Fracture — Timeknot site
    Palette drawn from the game's key art:
    deep space navy, inked cream, brass gold, ring teal, ring magenta */
 
@@ -159,7 +159,7 @@ a:hover { text-decoration: underline; }
   padding: 80px 24px 88px;
 }
 .hero-logo {
-  width: min(460px, 82vw);
+  width: min(560px, 86vw);
   filter: drop-shadow(0 6px 24px rgba(0, 0, 0, 0.65));
 }
 .hero-kicker {
@@ -256,6 +256,21 @@ a:hover { text-decoration: underline; }
 /* Reveal on scroll */
 .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .reveal.in { opacity: 1; transform: none; }
+
+/* ---------- Trailer ---------- */
+.trailer-panel {
+  max-width: 960px;
+  margin: 34px auto 0;
+}
+.trailer-panel video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(217, 164, 65, 0.35);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+  background: var(--navy-900);
+}
 
 /* ---------- Story ---------- */
 .story-grid {

@@ -1,4 +1,4 @@
-// Chrono-Fracture — Trefoil site
+// Chrono-Fracture — Timeknot site
 (function () {
   "use strict";
 
@@ -14,7 +14,7 @@
     [toggle, fab].forEach(function (btn) {
       if (!btn) return;
       btn.setAttribute("aria-pressed", playing ? "true" : "false");
-      btn.title = playing ? "Trailer theme: playing — click to pause" : "Play the Trefoil trailer theme";
+      btn.title = playing ? "Trailer theme: playing — click to pause" : "Play the Timeknot trailer theme";
     });
     if (fab) fab.setAttribute("aria-label", playing ? "Pause the trailer theme" : "Play the trailer theme");
     if (bigBtn) {
@@ -186,7 +186,7 @@
   /* ---------- Reveal on scroll ---------- */
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var revealTargets = document.querySelectorAll(
-    ".feature-card, .era-card, .shot, .fact-panel, .story-copy, .story-art, .music-panel, .press-grid > div, .contact-panel"
+    ".feature-card, .era-card, .shot, .fact-panel, .story-copy, .story-art, .trailer-panel, .music-panel, .press-grid > div, .contact-panel"
   );
   if ("IntersectionObserver" in window && !reduceMotion) {
     revealTargets.forEach(function (el) { el.classList.add("reveal"); });
