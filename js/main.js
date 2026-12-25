@@ -1,4 +1,4 @@
-// Chrono-Fracture — Timeknot site
+// Chrono-Fracture — Agent Rook site
 (function () {
   "use strict";
 
@@ -14,7 +14,7 @@
     [toggle, fab].forEach(function (btn) {
       if (!btn) return;
       btn.setAttribute("aria-pressed", playing ? "true" : "false");
-      btn.title = playing ? "Trailer theme: playing — click to pause" : "Play the Timeknot trailer theme";
+      btn.title = playing ? "Trailer theme: playing — click to pause" : "Play the Agent Rook trailer theme";
     });
     if (fab) fab.setAttribute("aria-label", playing ? "Pause the trailer theme" : "Play the trailer theme");
     if (bigBtn) {
